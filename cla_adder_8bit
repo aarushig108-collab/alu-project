@@ -1,5 +1,5 @@
 // ============================================================
-// Manchester Carry Chain - 1-bit Generate/Propagate Cell
+// Carry Lookahead Adder - 1-bit Generate/Propagate Cell
 // ============================================================
 module mcc_cell (
     input  a,
@@ -12,10 +12,10 @@ module mcc_cell (
 endmodule
 
 // ============================================================
-// 8-bit Manchester Carry Chain Adder
+// 8-bit Carry lookahead adder
 // Uses carry lookahead logic based on G and P signals
 // ============================================================
-module manchester_carry_adder_8bit (
+module carry_lookahead_adder_8bit (
     input  [7:0] a,
     input  [7:0] b,
     input        cin,
@@ -35,7 +35,7 @@ module manchester_carry_adder_8bit (
     mcc_cell cell6 (.a(a[6]), .b(b[6]), .g(g[6]), .p(p[6]));
     mcc_cell cell7 (.a(a[7]), .b(b[7]), .g(g[7]), .p(p[7]));
 
-    // Manchester Carry Chain: carry lookahead
+    // Carry lookahead
     assign c[0] = cin;
     assign c[1] = g[0] | (p[0] & c[0]);
     assign c[2] = g[1] | (p[1] & g[0]) | (p[1] & p[0] & c[0]);
