@@ -839,7 +839,7 @@ v0000016c5e85cef0_0 .net "a", 0 0, L_0000016c5e886fa0;  1 drivers
 v0000016c5e85c4f0_0 .net "b", 0 0, L_0000016c5e885ec0;  1 drivers
 v0000016c5e85b690_0 .net "g", 0 0, L_0000016c5e88d6f0;  1 drivers
 v0000016c5e85b7d0_0 .net "p", 0 0, L_0000016c5e88dc30;  1 drivers
-S_0000016c5e8064c0 .scope module, "adder_sub" "manchester_carry_adder_8bit" 3 39, 4 18 0, S_0000016c5e6d9290;
+S_0000016c5e8064c0 .scope module, "adder_sub" "carry_lookahead_adder_8bit" 3 39, 4 18 0, S_0000016c5e6d9290;
  .timescale 0 0;
     .port_info 0 /INPUT 8 "a";
     .port_info 1 /INPUT 8 "b";
