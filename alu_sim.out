@@ -55,7 +55,7 @@ E_0000016c5e7cfe40/1 .event anyedge, v0000016c5e877a50_0, v0000016c5e871470_0, v
 E_0000016c5e7cfe40 .event/or E_0000016c5e7cfe40/0, E_0000016c5e7cfe40/1;
 L_0000016c5e8ed3c0 .cmp/eq 8, v0000016c5e88ce00_0, L_0000016c5e8a0288;
 L_0000016c5e8ee9a0 .part v0000016c5e88ce00_0, 7, 1;
-S_0000016c5e6b62c0 .scope module, "adder_add" "manchester_carry_adder_8bit" 3 30, 4 18 0, S_0000016c5e6d9290;
+S_0000016c5e6b62c0 .scope module, "adder_add" "carry_lookahead_adder_8bit" 3 30, 4 18 0, S_0000016c5e6d9290;
  .timescale 0 0;
     .port_info 0 /INPUT 8 "a";
     .port_info 1 /INPUT 8 "b";
