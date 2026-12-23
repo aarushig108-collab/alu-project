@@ -1,5 +1,5 @@
 // ============================================================
-// Testbench for 8-bit ALU with Manchester Carry Adder
+// Testbench for 8-bit ALU with Carry Lookahead Adder
 // ============================================================
 `timescale 1ns/1ps
 
