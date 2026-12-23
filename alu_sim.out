@@ -1830,4 +1830,4 @@ T_3 ;
     "<interactive>";
     "tb_alu_8bit.v";
     "alu_8bit.v";
-    "manchester_carry_adder.v";
+    "carry_loohahead_adder.v";
